@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SWARA — CHAPTER 20 ✨🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Global Canvas for Confetti, Fireworks, Petals & Stars -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Atmospheric Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Main Responsive Stage -->
+  <div class="app-shell">
+    <main class="story-stage" id="story-stage">
+      <!-- Top Story HUD -->
+      <header class="story-hud" id="story-hud">
+        <div class="progress-track">
+          <div class="progress-fill" id="hud-progress-fill"></div>
+        </div>
+
+        <div class="hud-controls">
+          <div class="hud-left">
+            <button class="hud-btn" id="btn-prev" title="Previous chapter" aria-label="Previous chapter">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="hud-btn" id="btn-next-top" title="Next chapter" aria-label="Next chapter">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <button class="hud-badge" id="btn-chapter-map" title="Open All Chapters">
+            <span class="hud-dot"></span>
+            <span id="hud-chapter-label">1 / 12 · The Portal of Swara</span>
+            <span class="hud-chev">▾</span>
+          </button>
+
+          <div class="hud-right">
+            <button class="hud-btn" id="btn-sound" title="Toggle music & sound effects" aria-label="Toggle sound">
+              <span id="sound-icon">🔇</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- All Chapters Quick-Navigation Drawer -->
+      <aside class="chapter-drawer hidden" id="chapter-drawer" aria-label="All Chapters">
+        <div class="drawer-head">
+          <div>
+            <h3>SWARA — CHAPTER 20</h3>
+            <p class="drawer-sub">Jump to any chapter</p>
+          </div>
+          <button class="hud-btn" id="btn-close-drawer" aria-label="Close chapter map">✕</button>
+        </div>
+        <div class="drawer-list" id="drawer-list"></div>
+      </aside>
+
+      <!-- 40 Chapters Container -->
+      <div class="scenes-root" id="scenes-root"></div>
+    </main>
+  </div>
+
+  <!-- Guestbook Letter Reader Overlay (Chapter 39) -->
+  <div class="guestbook-modal hidden" id="guestbook-modal" role="dialog" aria-modal="true">
+    <div class="gb-letter-stage" id="gb-letter-stage">
+      <button class="gb-close-btn" id="gb-close-btn" aria-label="Close letter">✕ Close</button>
+      <div class="gb-paper">
+        <div class="gb-sender-badge" id="gb-sender-badge"></div>
+        <h3 class="gb-sender-name" id="gb-sender-name"></h3>
+        <div class="gb-message-body" id="gb-message-body"></div>
+        <div class="gb-heart-end hidden" id="gb-heart-end">💖</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional GSAP for silky timelines (graceful fallback if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
