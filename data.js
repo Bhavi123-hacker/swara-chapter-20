@@ -173,7 +173,7 @@ window.SWARA_DATA = (() => {
     {
       id: "wish-sachi",
       name: "Sachi",
-      message: "Happy Birthday Swara! 🎂\n(Sorry, she didn't send her message — I am sorry! 😅🧡)",
+      message: "On this special day I wanna wish you a lot of happiness and success..ur the kind  bestie anyone could ask for themselves..love youuuuu💗🤗",
       isPinned: false,
       date: "2026-12-01",
     }
